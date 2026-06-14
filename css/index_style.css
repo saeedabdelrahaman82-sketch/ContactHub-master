@@ -1,0 +1,26 @@
+
+body{
+  background-color: #F4F8FB;
+  height: 2000px;
+}
+.w-10 {
+  width: 5%;
+  height: 5%;
+
+}
+.w-30{
+  width: 32%;
+}
+.input-size{
+  width: 65%;
+  height: 50px;
+}
+.contact-w{
+  width: 49%;
+}
+.hr-5{
+  width: 100%;
+  height: 0.1px;
+  background-color: rgb(232, 232, 232);
+}
+
